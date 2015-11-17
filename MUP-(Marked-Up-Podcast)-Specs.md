@@ -28,6 +28,9 @@ attribute   | description
 ------------|--------------
 href        | HTML link to advertiser site
 title       | Header text for the ad
+img         | URL to image
+width       | px or %
+height      | px or %
 podcast     | Reference id for podcast displaying this ad
 support     | Comma-delimited string of reference ids to acknowledge tech or other support linking to this ad
 
